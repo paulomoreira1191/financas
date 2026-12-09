@@ -1,6 +1,6 @@
 ﻿// Guarda o app no celular para abrir sem internet.
 // Ao publicar uma versão nova do index.html, troque o número abaixo.
-const CACHE = 'minhas-financas-v4';
+const CACHE = 'minhas-financas-v5';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
